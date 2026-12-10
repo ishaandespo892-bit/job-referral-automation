@@ -66,7 +66,7 @@ class OutreachPipelineTests(unittest.TestCase):
                 writer = csv.writer(handle)
                 writer.writerow(["Serial No.", "Name", "Role", "Company", "Email ID", "Application Made"])
                 writer.writerow(["1", "Aarav Mehta", "HR", "Northstar", "aarav@example.com", ""])
-                writer.writerow(["2", "Neha Kapoor", "HR", "Brightleaf", "neha.kapoor@example.org", ""])
+                writer.writerow(["2", "Neha Kapoor", "HR", "Brightleaf", "neha@example.org", ""])
 
             results = run_batch(
                 csv_path=csv_path,
