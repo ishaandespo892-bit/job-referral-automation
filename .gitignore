@@ -1,0 +1,18 @@
+# Sensitive HR contact lists and generated personal drafts (NEVER commit PII)
+hr_contacts_original.xlsx
+hr_contacts_tracker.csv
+applications_copies/
+*.xlsx
+*.pdf
+
+# Credentials and environment files
+.env
+credentials.json
+token.json
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
